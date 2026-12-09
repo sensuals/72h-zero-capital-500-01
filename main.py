@@ -8,10 +8,10 @@ test booking lands, four clinics netting $578 inside 72 hours.
 
 import os
 
-TEXT = """Solo dev, $0 upfront, AI coding assistant: first $500 in 72h, paid on completion.
-1) H0-6 AI builds booking page (service, time, phone, confirmation + Formspree alert), GitHub Pages. Tap Book on 60 Google dentist/physio profiles; keep 15 dead/blank/looping, screenshot, build 8. Email/IG DM owner; buyer: owner, patients lost to dead button. Script: "09:14 your Book button dead-ends (screenshot). Reviewer: 'couldn't reach them.' Free replacement: [link]. Paste in Appointments; $149 after test + confirmation land."
-2) H6-48 Yes: send paste steps; owner pastes URL (2 min, no login shared) or 10-min guided paste + test. Test lands, Stripe link, $149 in. H30: "Still dead (14:02 screenshot). [link] live. Paste + test; $149 when it lands."
-3) H48-72 Under 4? Tap Book on 60 vets/opticians, $149, no discount. Script: "10:20: Book link blank (screenshot). Page: [link]. Paste in Appointments; $149 after your test lands." 60 taps, 15 dead, 8 pages, 6 replies, 4 paid = $596, net $578 after fees."""
+TEXT = """Solo dev, $0, AI coding assistant: first $500 in 72h, paid on completion.
+1) H0-6 AI builds booking pages (service, time, phone, Formspree alert, clinic confirms), GitHub Pages. Tap Book on Google dentist/physio profiles until 15 dead/blank/looping, "couldn't reach them" review; build 15. WhatsApp/IG listed number; owner loses patients. Script: "09:14 Book button dead-ends (screenshot). Reviewer: 'couldn't reach them.' Replacement [link]. Paste in Appointments, Book button/IG bio; $149 after test lands."
+2) H6-48 Yes: "Paste [link] in Appointments > Booking link; test; $149 when it lands." 2-min paste (no shared login) or 10-min guided paste; TEST till paid. Test lands, Stripe link, $149 in. H30: "Still dead (14:02 screenshot) [link]. Paste + test; $149 when it lands."
+3) H48-72 Under 4? Repeat vets/opticians, 15 pages, $149. Script: "10:20 Book link blank (screenshot). [link] Paste in Appointments; $149 after your test lands." 120 taps, 30 sent, 12 replies, 4 paid: $596, net $578."""
 
 
 def main() -> None:
